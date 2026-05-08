@@ -1,0 +1,88 @@
+.box-gr {
+  background-color: rgb(140, 139, 139);
+  width: 100px;
+  height: 100px;
+  margin: 10px;
+}
+
+.box1 {
+  float: left;
+}
+
+.box2 {
+  float: right;
+}
+
+.box3 {
+  float: left;
+}
+
+.box4,
+.box5,
+.box6 {
+  float: right;
+}
+
+.box7,
+.box8 {
+  float: left;
+}
+
+.box9,
+.box10 {
+  float: right;
+}
+
+.box12,
+.box13,
+.box11 {
+  float: right;
+}
+
+.two-div {
+  width: auto;
+  float: right;
+
+}
+
+.box13,
+.box14 {
+  width: 200px;
+  height: 220px;
+  float: left;
+}
+
+.box12,
+.box16 {
+  clear: both;
+}
+
+.three-div {
+  width: auto;
+
+  float: right;
+}
+
+.container3 {
+  height: auto;
+}
+
+.container1,
+.container2,
+.container3,
+.container4,
+.container5 {
+  width: auto;
+  margin-bottom: 60px;
+}
+
+.clearfix::after {
+  content: "";
+  clear: both;
+  display: block;
+}
+
+.three-div-2 {
+  width: 340px;
+  margin: 0 auto;
+}
